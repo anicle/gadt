@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Demo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>JavaScript Demo</h1>
+  <p>Check the console for JS output.</p>
+  <button id="testBtn">Click me</button>
+  <script src="main.js"></script>
+  <script>
+    document.getElementById('testBtn').addEventListener('click', () => {
+      alert('Hello from JS!');
+    });
+  </script>
+</body>
+</html>

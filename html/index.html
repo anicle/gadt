@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Great Alpha Designs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap row">
+      <a class="brand" href="#home" aria-label="Great Alpha Designs home">
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+          <path d="M4 46V18L27 4l23 14v28H39L27 23 15 46H4M10 39V22l17-11 17 11v17M21 46l6-11 6 11Z" stroke-linejoin="miter"/>
+        </svg>
+        <span>Great Alpha<small>DESIGNS</small></span>
+      </a>
+      <nav id="nav">
+        <a class="active" href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="#contact">Get a Quote <svg><use href="#diag"/></svg></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Custom carpentry · Gauteng, SA</div>
+        <h1>Custom furniture,<br><em>crafted for you.</em></h1>
+        <p>From fitted kitchens to bespoke wardrobes, we design and build furniture that fits your space and your life.</p>
+        <div class="actions">
+          <a class="btn mint" href="https://wa.me/27822318934?text=Hi%20Great%20Alpha%20Designs%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener">
+            <svg><use href="#wa"/></svg>WhatsApp Us
+          </a>
+          <a class="btn outline" href="#gallery">View Gallery <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="wrap section">
+      <div class="row heading">
+        <div>
+          <div class="eyebrow">Our services</div>
+          <h2>What we make</h2>
+        </div>
+        <a class="link" href="#gallery">Explore the gallery <svg><use href="#arrow"/></svg></a>
+      </div>
+      <div class="grid" id="servicesGrid"></div>
+    </section>
+
+    <section id="about" class="section pale">
+      <div class="wrap split">
+        <img id="aboutPhoto" loading="lazy" alt="Dining space with timber furniture">
+        <div>
+          <div class="eyebrow">About Great Alpha Designs</div>
+          <h2>Made in Soweto.<br>Built around you.</h2>
+          <p class="copy">Based at Orlando West Industrial Park, we make custom furniture for homes and workplaces across Gauteng.</p>
+          <p class="copy">Have an awkward corner, a growing family or a new office to furnish? Send us your ideas, a photo and rough measurements. We’ll discuss the layout, finishes and your location before preparing a quote.</p>
+          <a class="link" href="#contact">Talk to us about your space <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section wrap">
+      <div class="eyebrow">Furniture gallery</div>
+      <h2>Ideas for your space</h2>
+      <p class="copy">Choose a design to see how we can adapt it for you.</p>
+      <div class="filters" id="filters" aria-label="Filter gallery"></div>
+      <div class="grid gallery" id="galleryGrid"></div>
+    </section>
+
+    <section id="contact" class="dark section">
+      <div class="wrap split">
+        <div>
+          <div class="eyebrow">Contact us</div>
+          <h2>Let’s plan your<br><em>next project.</em></h2>
+          <p class="copy">Call, WhatsApp or arrange a visit to our Soweto workshop.</p>
+          <a class="contact" href="tel:+27822318934">
+            <svg viewBox="0 0 24 24"><path d="M6 3H3c-1 11 7 19 18 18v-5l-5-2-2 2c-3-1-5-3-6-6l2-2-2-5Z"/></svg>+27 82 231 8934
+          </a>
+          <a class="contact" href="https://wa.me/27822318934" target="_blank" rel="noopener">
+            <svg><use href="#wa"/></svg>Chat on WhatsApp
+          </a>
+          <a class="contact" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=42+Orlando+West+Industrial+Park+Orlando+West+Soweto+1804+South+Africa">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle></svg>
+            Google Maps
+          </a>
+        </div>
+        <div class="social">
+          <a href="#" target="_blank" rel="noopener">Facebook</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
